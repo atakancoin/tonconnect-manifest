@@ -1,0 +1,11 @@
+{
+  "name": "Tether USD",
+  "symbol": "USDT",
+  "decimals": 9,
+  "description": "",
+  "image": "",
+  "image_data": "",
+  "amount_style": null,
+  "render_type": null,
+  "uri": ""
+}
